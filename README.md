@@ -1,4 +1,4 @@
-# NovaPrint Multiservicios
+ # NovaPrint Multiservicios
 
 Aplicación web hecha con Java y Spring Boot para un negocio de impresiones, fotocopias y servicios de oficina. Rama de integración: `develop`. Versión estable: `main`.
 
